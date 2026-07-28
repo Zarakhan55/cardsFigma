@@ -1,0 +1,81 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f5f7fb;
+    font-family:'Poppins',sans-serif;
+}
+
+/* Container */
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+/* Card */
+.card{
+    position:relative;
+    width:450px;
+    height:430px;
+    background:#fff;
+    border-radius:20px;
+    box-shadow:0 10px 60px rgba(38,45,118,0.08);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:80px 35px 35px;
+}
+
+/* Icon Circle */
+.icon{
+    position:absolute;
+    top:-40px;
+    left:50%;
+    transform:translateX(-50%);
+
+    width:80px;
+    height:80px;
+    background:#00CBB8;
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Icon Image */
+.icon img{
+    width:38px;
+    height:38px;
+    object-fit:contain;
+}
+
+/* Content */
+.content{
+    text-align:center;
+}
+
+/* Heading */
+.content h3{
+    font-size:30px;
+    font-weight:500;
+    color:#2F327D;
+    line-height:1.4;
+    margin-bottom:20px;
+}
+
+/* Paragraph */
+.content p{
+    font-size:20px;
+    font-weight:400;
+    color:#696984;
+    line-height:1.8;
+}
